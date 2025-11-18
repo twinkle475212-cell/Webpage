@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Future of AI</title>
+  
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    
+    body {
+      background: #0e0e21;
+      color: white;
+      line-height: 1.6;
+    }
+    
+    /* NAVBAR */
+    header {
+      background: rgba(12, 12, 40, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .logo-img {
+      width: 120px;
+      height: auto;
+      cursor: pointer;
+    }
+    
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+    
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+    
+    nav ul li a:hover {
+      color: #00eaff;
+    }
+    
+    /* HERO (Kanopi style) */
+    .hero-kanopi {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 60px;
+      background-color: #11403f; /* dark greenish background */
+      min-height: 80vh;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    
+    .hero-kanopi .text-content {
+      flex: 1 1 400px;
+      max-width: 600px;
+    }
+    
+    .hero-kanopi h1 {
+      font-weight: 900;
+      font-size: 3.5rem;
+      line-height: 1.1;
+      color: #e6f0ec; /* off-white */
+      margin-bottom: 30px;
+    }
+    
+    .hero-kanopi .author {
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      color: #d0e8e2;
+    }
+    
+    .hero-kanopi .author img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #aad1cd;
+    }
+    
+    .hero-kanopi img.hero-image {
+      flex: 1 1 400px;
+      max-width: 700px;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+      object-fit: cover;
+    }
+    
+    /* Sections styling (your AI sections) */
+    section {
+      width: 85%;
+      margin: 60px auto;
+      padding: 60px 40px;
+      background: linear-gradient(135deg, #1a1a33, #26264a);
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+      color: #e1e1e1;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px #00eaff;
+    }
+    
+    section h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #00eaff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .icon {
+      font-size: 1.5rem;
+    }
+    
+    .section-img {
+      width: 80%;
+      max-width: 600px;
+      border-radius: 15px;
+      margin: 20px auto 30px;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+    }
+    
+    /* Footer */
+    footer {
+      background: #0a0a18;
+      padding: 25px;
+      text-align: center;
+      color: #00eaff;
+    }
+    
+    footer .footer-links a {
+      margin: 0 10px;
+      color: #00eaff;
+      text-decoration: none;
+    }
+    
+    footer .footer-links a:hover {
+      text-decoration: underline;
+    }
+    
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-kanopi {
+        flex-direction: column;
+        padding: 40px 20px;
+      }
+      
+      .hero-kanopi .text-content, .hero-kanopi img.hero-image {
+        max-width: 100%;
+      }
+      
+      header {
+        padding: 15px 20px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .hero-kanopi h1 {
+        font-size: 2.2rem;
+      }
+      
+      nav ul {
+        gap: 15px;
+      }
+      
+      nav ul li a {
+        font-size: 14px;
+      }
+      
+      footer {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="C:\Users\Student\Desktop\wa.jpg" alt="AI Logo" class="logo-img" />
+    <nav>
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#medical">Medical</a></li>
+        <li><a href="#business">Business</a></li>
+        <li><a href="#transport">Transport</a></li>
+        <li><a href="#entertainment">Entertainment</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <!-- Hero section -->
+  <section class="hero-kanopi">
+    <div class="text-content">
+      <h1>The Future of AI: Transforming Our World</h1>
+      <div class="author">
+        <img src="C:\Users\Student\Desktop\Smile.jpg" alt="Author" />
+        Twinkle
+      </div>
+    </div>
+    <img
+      src="C:\Users\Student\Desktop\H.jpg"
+      alt="Futuristic AI imagery"
+      class="hero-image"
+    />
+  </section>
+<!-- About the Future of AI Section Start -->
+<section id="about-ai" class="section">
+  <h2><i class="fas fa-robot icon"></i> About the Future of AI</h2>
+  <p style="max-width: 700px; margin: 0 auto; font-size: 1.15rem; line-height: 1.5;">
+    Artificial Intelligence (AI) is rapidly evolving and shaping every aspect of
+    our lives. From automating routine tasks to driving innovation in healthcare,
+    transportation, and education, AI promises to revolutionize how we interact with
+    technology and each other. As we look to the future, AI holds the potential to
+    solve complex problems, increase efficiency, and create opportunities previously
+    unimaginable. However, it also raises important ethical questions and challenges
+    around privacy, job displacement, and decision-making transparency. Understanding
+    the future of AI means embracing its vast possibilities while carefully considering
+    its societal impact.
+  </p>
+</section>
+<!-- About the Future of AI Section End -->
+
+  
+  <!-- AI Future Sections -->
+  <section id="education" class="section">
+    <h2><i class="fas fa-graduation-cap icon"></i> AI in Education</h2>
+    <img src="C:\Users\Student\Desktop\Twinkle\IMG-20251107-WA0023 (1).jpg" alt="AI Education" class="section-img" />
+    <p>
+      AI tutors, personalized learning, and virtual classrooms are reshaping the
+      future of education.
+    </p>
+  </section>
+  
+  <section id="medical" class="section">
+    <h2><i class="fas fa-heartbeat icon"></i> AI in Medical Field</h2>
+    <img src="C:\Users\Student\Desktop\Twinkle\IMG-20251107-WA0025.jpg" alt="AI Medical" class="section-img" />
+    <p>
+      AI helps analyze medical images, predict diseases, and support advanced
+      robotic surgeries.
+    </p>
+  </section>
+  
+  <section id="business" class="section">
+    <h2><i class="fas fa-briefcase icon"></i> AI in Business</h2></i> AI in Business</h2>
+    <img src="C:\Users\Student\Desktop\business.jpg" alt="AI Business" class="section-img" />
+    <p>
+      AI enables automation, market predictions, and smarter business decisions
+      across industries.
+    </p>
+  </section>
+  
+  <section id="transport" class="section">
+    <h2><i class="fas fa-car icon"></i> AI in Transportation</h2>
+    <img src="C:\Users\Student\Desktop\transport.jpg" alt="AI Transport" class="section-img" />
+    <p>
+      Self-driving cars, drones, and smart traffic systems will transform mobility
+      forever.
+    </p>
+  </section>
+  
+  <section id="entertainment" class="section">
+    <h2><i class="fas fa-film icon"></i> AI in Entertainment</h2>
+    <img src="C:\Users\Student\Desktop\Enter.jpg" alt="AI Entertainment" class="section-img" />
+    <p>
+      AI-generated movies, games, and art are pushing creativity to new
+      boundaries.
+    </p>
+  </section>
+  
+  <footer>
+    <div class="footer-links">
+      <a href="#education">Education</a>
+      <a href="#medical">Medical</a>
+      <a href="#business">Business</a>
+      <a href="#transport">Transport</a>
+      <a href="#entertainment">Entertainment</a>
+    </div>
+    <p>© 2025 The Future of AI | Designed for Innovation</p>
+  </footer>
+</body>
+</html>
